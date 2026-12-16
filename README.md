@@ -6,7 +6,7 @@ Designed and built by **Liat Inbar Reis**.
 
 **▶ Try it:** https://liatinbar.github.io/insurance-kb/ · **📖 [Full case study](https://liatinbar.github.io/portfolio/work/knowledge-base.html)**
 
-> **About the content:** this is a public demo of a knowledge base I designed and built for **wecom**'s customer service team. The real app and its content are internal, so this version runs the same interface with **dummy content** for a fictional insurer ("ניבה ביטוח"). None of the items, names or procedures are real.
+> **About the content:** this is an experimental public version of an internal knowledge base I designed and built for a real mobile operator's customer service team. The real app and its content are internal, so this version runs the same interface with **dummy content** for a fictional insurer ("ניבה ביטוח"). None of the items, names or procedures are real.
 
 ## What the demo shows
 
