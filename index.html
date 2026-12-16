@@ -1414,7 +1414,7 @@ h2.av-part{scroll-margin-top:84px}
 .av-notes li::before{content:'*';position:absolute;right:2px;top:0;font-weight:700;color:var(--text-2)}
 
 /* ── DEMO ROLE GATE ── */
-body.gate-open{overflow:hidden}
+body.gate-open{overflow:hidden}body.gate-open>:not(#nb-gate){display:none!important}
 /* Entry screen (password, then role), styled after the brand site: light grey with a
    red-orange-to-peach glow, a white card, the red-orange logo on white, an orange CTA. */
 #nb-gate{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:20px;overflow-y:auto;direction:rtl;font-family:Rubik,sans-serif;

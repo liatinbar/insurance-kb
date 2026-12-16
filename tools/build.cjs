@@ -43,6 +43,8 @@ sub('(כלים ← wecom מאגר ידע)', '(כלים ← מאגר ידע)', 'i
 sub("'שחר להשלים'", "'להשלמה'", 'track state');
 sub('חיפוש בכל הידע: שם, תוכן, תגית (#eSIM)…', 'חיפוש בכל הידע: שם, תוכן, תגית (#רכב)…', 'search placeholder');
 
+// Login screen: the page behind it must not scroll (swipes in the portfolio phone frame got stuck).
+sub('body.gate-open{overflow:hidden}', 'body.gate-open{overflow:hidden}body.gate-open>:not(#nb-gate){display:none!important}', 'gate scroll');
 // Demo gate: no password (the role picker stays).
 sub(/function nbIsUnlocked\(\)\{[^\n]*\}/, 'function nbIsUnlocked(){ return true; }', 'password');
 
